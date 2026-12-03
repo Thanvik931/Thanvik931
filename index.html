@@ -253,6 +253,8 @@
         <!-- ── BRAND / AFFILIATIONS STRIP (Smooth Monospace Marquee) ── -->
         <section class="affiliations-strip" aria-label="Highlights and affiliations">
             <div class="affiliations-track">
+                <div class="affil-item"><i class="fas fa-satellite-dish" aria-hidden="true"></i> AltiSignal (3D Aerial 5G + PostGIS + XGBoost)</div>
+                <div class="affil-sep">/</div>
                 <div class="affil-item"><i class="fas fa-file-lines" aria-hidden="true"></i> IEEE NEPCON 2026 (Accepted Paper)</div>
                 <div class="affil-sep">/</div>
                 <div class="affil-item"><i class="fas fa-briefcase" aria-hidden="true"></i> StepUp for AI (Frontend Intern)</div>
@@ -295,7 +297,7 @@
                     <!-- PROJECT 01: NEUROCLOAK -->
                     <article class="project-item">
                         <div class="pi-left">
-                            <span class="pi-num">01 / 04</span>
+                            <span class="pi-num">01 / 05</span>
                         </div>
 
                         <div class="pi-main">
@@ -344,10 +346,63 @@
                         </div>
                     </article>
 
-                    <!-- PROJECT 02: SATELLITE GROUND STATION BOOKING PLATFORM -->
+                    <!-- PROJECT 02: ALTISIGNAL -->
                     <article class="project-item">
                         <div class="pi-left">
-                            <span class="pi-num">02 / 04</span>
+                            <span class="pi-num">02 / 05</span>
+                        </div>
+
+                        <div class="pi-main">
+                            <div class="pi-title-row">
+                                <h3 class="pi-name">AltiSignal</h3>
+                                <span class="pi-badge flagship">Flagship</span>
+                                <span class="pi-badge">GeoDjango + Next.js + Kotlin</span>
+                            </div>
+                            <p class="pi-tagline">Altitude-Aware 4G/5G Coverage Mapping, Pre-Flight Mission Briefs &amp; Link-Loss Prediction for Drone Operations</p>
+                            <p class="pi-desc">
+                                End-to-end aerial RF intelligence platform that crowdsources sky-level telemetry
+                                (RSRP, RSRQ, SINR, Cell ID, PCI) via a 1 Hz Kotlin Android agent, aggregates
+                                measurements into 3D Uber H3 hexagons across 0m–120m altitude bands in PostgreSQL +
+                                PostGIS via Celery + Redis, and delivers unified pre-flight mission briefs combining
+                                XGBoost link-loss prediction with DigitalSky airspace intersections and live SSE updates.
+                            </p>
+
+                            <div class="pi-specs">
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">3D H3 &amp; PostGIS</span>
+                                    <span class="pi-spec-detail">0m–120m bands &amp; Gap View (&ge;10 dB)</span>
+                                </div>
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">XGBoost + 3GPP</span>
+                                    <span class="pi-spec-detail">RF link-loss &amp; safe-altitude optimizer</span>
+                                </div>
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">1 Hz Kotlin Agent</span>
+                                    <span class="pi-spec-detail">Room buffer, WorkManager &amp; EncryptedPrefs</span>
+                                </div>
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">35 Pytest + 7 E2E</span>
+                                    <span class="pi-spec-detail">Docker Compose &amp; GitHub Actions CI</span>
+                                </div>
+                            </div>
+
+                            <div class="pi-stack">
+                                Django 5 · GeoDjango · PostGIS · Next.js 15 · TypeScript · deck.gl · Kotlin · Redis · Celery · XGBoost
+                            </div>
+                        </div>
+
+                        <div class="pi-right">
+                            <a href="https://github.com/Thanvik931/AltiSignal" target="_blank" rel="noopener"
+                                class="btn btn-sm btn-outline">
+                                <i class="fab fa-github" aria-hidden="true"></i> <span>Repository</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 03: SATELLITE GROUND STATION BOOKING PLATFORM -->
+                    <article class="project-item">
+                        <div class="pi-left">
+                            <span class="pi-num">03 / 05</span>
                         </div>
 
                         <div class="pi-main">
@@ -400,10 +455,10 @@
 
                 <!-- 2-COLUMN SUBGRID: COMPACT PROJECTS -->
                 <div class="projects-subgrid" style="margin-top: 24px;" data-stagger>
-                    <!-- Project 3: VR Robotic Arm Simulator -->
+                    <!-- Project 4: VR Robotic Arm Simulator -->
                     <div class="project-card-compact">
                         <div class="compact-header">
-                            <span class="card-badge-num">PROJECT 03 · IN PROGRESS</span>
+                            <span class="card-badge-num">PROJECT 04 · IN PROGRESS</span>
                             <div class="compact-links">
                                 <a href="https://github.com/Thanvik931" target="_blank" rel="noopener"
                                     class="icon-link" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
@@ -424,10 +479,10 @@
                         </div>
                     </div>
 
-                    <!-- Project 4: StepUp for AI Investor Dashboard -->
+                    <!-- Project 5: StepUp for AI Investor Dashboard -->
                     <div class="project-card-compact">
                         <div class="compact-header">
-                            <span class="card-badge-num">PROJECT 04 · INTERNSHIP</span>
+                            <span class="card-badge-num">PROJECT 05 · INTERNSHIP</span>
                             <div class="compact-links">
                                 <a href="https://github.com/Thanvik931" target="_blank" rel="noopener"
                                     class="icon-link" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
