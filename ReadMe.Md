@@ -68,11 +68,12 @@ A live monitor that models how an AI system makes decisions, so its behaviour ca
 - 🔗 [Live demo](https://neuro-cloak.vercel.app/)
 <!-- ADD: NeuroCloak repo link here -->
 
-### 🔍 TrustLens AI: NLP-based AI Governance Platform
-Analyzes model outputs for trust and compliance signals, exposed through a REST API with an interactive dashboard.
+### 📡 AltiSignal: Altitude-Aware 4G/5G Coverage Mapping & Link-Loss Prediction
+An end-to-end aerial RF intelligence platform for drone operations that crowdsources sky-level cellular telemetry (`RSRP`, `RSRQ`, `SINR`, `Cell ID`, `PCI`) via a 1 Hz Kotlin Android agent, aggregates measurements into 3D Uber H3 hexagons (`0m–120m` bands) in PostgreSQL + PostGIS via Celery + Redis, and delivers unified pre-flight mission briefs combining XGBoost link-loss prediction with DigitalSky airspace intersections.
 
-- Stack: `Python` `FastAPI` `SQLAlchemy` `Streamlit`
-<!-- ADD: TrustLens live demo link and repo link here -->
+- 3D Altitude Slider (`0m–120m`), Gap View (`>= 10 dB` loss), live SSE updates, and RAG Flight Copilot
+- Stack: `Django 5` `GeoDjango` `PostGIS` `Next.js 15` `TypeScript` `deck.gl` `Kotlin` `Redis` `Celery` `XGBoost`
+- 🔗 [Repository](https://github.com/Thanvik931/AltiSignal)
 
 ### 📊 Investor Dashboard (StepUp for AI)
 A frontend dashboard for the StepUp for AI platform with three switchable panels (Pitch Decks, Investor Profile, Contact Details), live filtering, and shortlisting that persists in localStorage. Dark glassmorphic UI.
