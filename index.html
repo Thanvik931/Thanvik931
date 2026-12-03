@@ -1,607 +1,940 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
 
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sama Thanvik Reddy — Personal Portfolio</title>
-  <meta name="description" content="Personal Developer Portfolio of Sama Thanvik Reddy — B.Tech CSE Student at KL University, AI Governance & Full-Stack Developer." />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sama Thanvik Reddy — Computer Science &amp; AI-Governance Engineer</title>
+    <meta name="description"
+        content="Portfolio of Sama Thanvik Reddy. Computer Science undergraduate at KL University (CGPA 9.1), IEEE NEPCON 2026 published author, MongoDB Hackathon Runner-Up, and Open Source Contributor.">
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
 
-  <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="./style.css">
+    <!-- Fonts: Space Grotesk + Inter + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=1">
 </head>
 
-<body>
-  <!-- Ambient Gradient Background -->
-  <div class="ambient-glow"></div>
+<body class="is-loading">
 
-  <!-- Toast Notification Container -->
-  <div id="toast-container" class="toast-container"></div>
-
-  <!-- Navbar -->
-  <header id="navbar">
-    <nav class="glass-nav">
-      <a href="#hero" class="logo">
-        <span class="logo-dot"></span> Sama Thanvik Reddy
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <button id="resume-modal-btn" class="btn btn-sm btn-secondary">
-          <span>📄 Resume</span>
-        </button>
-        
-        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
-          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-          </svg>
-          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-      <div class="hero-grid">
-        
-        <div class="hero-text-content">
-          <h1 class="hero-name">Sama Thanvik Reddy</h1>
-
-          <div class="hero-subtitle">
-            AI Systems & Full-Stack Developer
-          </div>
-
-          <p class="hero-description">
-            3rd-year B.Tech CSE student at <strong>KL University (CGPA 9.0 / 10.0)</strong> building strong <strong>Data Structures & Algorithms (DSA) in Java</strong>, specializing in <strong>AI Governance</strong>, <strong>Full-Stack Applications (React 18 / FastAPI)</strong>, and <strong>RPA Automation</strong>.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">
-              <span>View Featured Projects</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </a>
-            <button id="hero-resume-btn" class="btn btn-secondary">
-              <span>📄 Resume PDF</span>
-            </button>
-            <a href="#contact" class="btn btn-secondary">
-              <span>💼 Contact Me</span>
-            </a>
-          </div>
-
-          <div class="hero-socials" style="flex-wrap: wrap;">
-            <a href="https://github.com/Thanvik931" target="_blank" rel="noopener" class="social-pill">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              <span>GitHub</span>
-            </a>
-            <a href="https://www.linkedin.com/in/sama-thanvik-reddy-127b76320/" target="_blank" rel="noopener" class="social-pill">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-              <span>LinkedIn</span>
-            </a>
-            <a href="https://leetcode.com/u/Sama_Reddy/" target="_blank" rel="noopener" class="social-pill">
-              <span>⚡ LeetCode</span>
-            </a>
-            <a href="https://codeforces.com/profile/Thanvik931" target="_blank" rel="noopener" class="social-pill">
-              <span>🏆 Codeforces</span>
-            </a>
-            <a href="https://www.codechef.com/users/void_weasel_26" target="_blank" rel="noopener" class="social-pill">
-              <span>🧑‍🍳 CodeChef</span>
-            </a>
-            <button class="social-pill copy-email-btn" title="Click to copy email">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-              <span>thanvikreddy2@gmail.com</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Real Photo -->
-        <div class="hero-photo-wrapper">
-          <div class="photo-card">
-            <img src="/profile.jpg" alt="Sama Thanvik Reddy" class="real-photo" />
-            <div class="photo-caption-bar">
-              <span class="photo-name">Sama Thanvik Reddy</span>
-              <span class="photo-role">B.Tech CSE @ KL University</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-      <div class="section-head">
-        <span class="section-label">BACKGROUND</span>
-        <h2 class="section-heading">About Me</h2>
-      </div>
-
-      <div class="about-card-clean">
-        <p>
-          I am a 3rd-year Computer Science & Engineering undergraduate at <strong>KL University (KLH)</strong> in Hyderabad with a CGPA of <strong>9.0 / 10.0</strong>. I specialize in building high-performance web applications, mastering <strong>Data Structures & Algorithms in Java</strong>, and engineering responsible AI governance systems.
-        </p>
-        <p>
-          My work bridges <strong>modern full-stack engineering</strong> (React 18, TypeScript, FastAPI) with <strong>Explainable AI & Governance</strong>. Currently, I am authoring a <strong>conference research paper</strong> focusing on cognitive monitoring metrics and governance frameworks derived from my flagship project, <strong>NeuroCloak</strong>.
-        </p>
-        <p>
-          Beyond academics, I serve as a Frontend Developer at <strong>StepUp for AI</strong>, actively contribute to open-source via <strong>GSSoC 2026</strong>, hold an <strong>Automation Anywhere Certified Advanced Developer credential</strong> in enterprise RPA, and secured <strong>2nd Place</strong> in the KLH Internal Hackathon.
-        </p>
-
-        <div class="about-fact-grid">
-          <div class="fact-item">
-            <span class="fact-icon">📍</span>
-            <div>
-              <strong>Location</strong>
-              <span>Hyderabad, India</span>
-            </div>
-          </div>
-          <div class="fact-item">
-            <span class="fact-icon">🎓</span>
-            <div>
-              <strong>Education</strong>
-              <span>B.Tech CSE (2024 – 2028)</span>
-            </div>
-          </div>
-          <div class="fact-item">
-            <span class="fact-icon">💻</span>
-            <div>
-              <strong>Focus</strong>
-              <span>AI Governance & Web Apps</span>
-            </div>
-          </div>
-          <div class="fact-item">
-            <span class="fact-icon">🎗️</span>
-            <div>
-              <strong>Leadership</strong>
-              <span>NCC Cadet ('A' & 'B' Certs)</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Projects -->
-    <section id="projects" class="section">
-      <div class="section-head">
-        <span class="section-label">PORTFOLIO</span>
-        <h2 class="section-heading">Featured Projects</h2>
-      </div>
-
-      <div class="projects-featured-grid">
-        
-        <!-- Project 1: NeuroCloak -->
-        <article class="project-card-clean">
-          <div>
-            <div class="project-badge">AI Governance & Real-Time UI</div>
-            <h3 class="project-card-title">NeuroCloak — AI Governance Dashboard</h3>
-            <div class="project-dates">Aug 2024 – Present</div>
-
-            <p class="project-text">
-              Real-time multi-layer AI governance monitoring platform designed to measure and visualize 5 cognitive metrics across 3 live AI demo environments.
-            </p>
-
-            <ul class="project-bullets">
-              <li><strong>Frontend Development:</strong> Built responsive React 18 & TypeScript frontend with WebSocket streaming for live metric updates.</li>
-              <li><strong>Research & Publication:</strong> Currently authoring a conference paper on NeuroCloak's multi-layer cognitive monitoring framework and AI governance metrics.</li>
-              <li><strong>Team Leadership:</strong> Led 4-person cross-functional team across frontend, backend, and research over 5 months.</li>
-              <li><strong>Containerized Stack:</strong> Containerized using Docker for reliable multi-environment deployment.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="project-tech-tags">
-              <span class="tech-tag">Conference Paper</span>
-              <span class="tech-tag">React 18</span>
-              <span class="tech-tag">TypeScript</span>
-              <span class="tech-tag">WebSockets</span>
-              <span class="tech-tag">Docker</span>
-              <span class="tech-tag">AI Governance</span>
+    <!-- ── STUDIO SHUTTER PRELOADER ── -->
+    <div id="loader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-header">
+                <span class="loader-mono">ST / ARCHITECTURE</span>
+                <span class="loader-mono">HYDERABAD, IN &bull; 2026</span>
             </div>
 
-            <a href="https://github.com/Thanvik931/NeuroCloak.git" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
-              <span>View Repository</span>
-            </a>
-          </div>
-        </article>
-
-        <!-- Project 2: StepUp for AI -->
-        <article class="project-card-clean">
-          <div>
-            <div class="project-badge">Frontend Development & AI Platform</div>
-            <h3 class="project-card-title">StepUp for AI — Frontend Developer</h3>
-            <div class="project-dates">Ongoing – Ending Aug 15, 2026</div>
-
-            <p class="project-text">
-              Working as a Frontend Developer on StepUp for AI, engineering intuitive user interfaces, responsive dashboards, and interactive web components.
-            </p>
-
-            <ul class="project-bullets">
-              <li><strong>Frontend Architecture:</strong> Building scalable React & TypeScript components for AI learning and interactive features.</li>
-              <li><strong>UI/UX Design & Responsiveness:</strong> Designing accessible layouts and optimizing state management for seamless cross-device performance.</li>
-              <li><strong>API Integration:</strong> Collaborating with backend services to connect real-time data feeds and user workflows.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="project-tech-tags">
-              <span class="tech-tag">Frontend Dev</span>
-              <span class="tech-tag">React</span>
-              <span class="tech-tag">TypeScript</span>
-              <span class="tech-tag">HTML5/CSS3</span>
-              <span class="tech-tag">UI/UX</span>
-              <span class="tech-tag">AI Platform</span>
+            <div class="loader-center">
+                <div class="loader-counter-wrap">
+                    <span class="loader-num" id="loaderNum">00</span>
+                    <span class="loader-pct">%</span>
+                </div>
+                <div class="loader-track">
+                    <div class="loader-progress" id="loaderProgress"></div>
+                </div>
+                <div class="loader-status" id="loaderStatus">INITIALIZING CORE ARCHITECTURE...</div>
             </div>
 
-            <a href="https://github.com/Thanvik931" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
-              <span>View GitHub Profile</span>
-            </a>
-          </div>
-        </article>
-
-      </div>
-
-      <!-- More Repos -->
-      <div style="margin-bottom: 1.5rem;">
-        <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 0.3rem;">Other GitHub Repositories</h3>
-        <p style="font-size: 0.88rem; color: var(--text-secondary);">Synced live via GitHub API</p>
-      </div>
-
-      <div id="github-projects" class="repo-grid-clean">
-        <p style="grid-column: 1 / -1; color: var(--text-secondary);">Loading repositories...</p>
-      </div>
-    </section>
-
-    <!-- Technical Skills -->
-    <section id="skills" class="section">
-      <div class="section-head">
-        <span class="section-label">EXPERTISE</span>
-        <h2 class="section-heading">Technical Skills</h2>
-      </div>
-
-      <div class="skills-grid-clean">
-        
-        <div class="skill-box-clean">
-          <h3>🧠 AI & ML Governance</h3>
-          <ul class="skill-items">
-            <li><span>SHAP & LIME Interpretability</span></li>
-            <li><span>LLM Prompt Engineering</span></li>
-            <li><span>Fairlearn & AIF360</span></li>
-            <li><span>EU AI Act & NIST RMF Standards</span></li>
-          </ul>
-        </div>
-
-        <div class="skill-box-clean">
-          <h3>💻 Languages & Core CS</h3>
-          <ul class="skill-items">
-            <li><span>Java (Data Structures & Algorithms)</span></li>
-            <li><span>Python</span></li>
-            <li><span>JavaScript & TypeScript</span></li>
-            <li><span>SQL & Relational Databases</span></li>
-            <li><span>C & Core CS Concepts</span></li>
-          </ul>
-        </div>
-
-        <div class="skill-box-clean">
-          <h3>🌐 Web & Backend Frameworks</h3>
-          <ul class="skill-items">
-            <li><span>React 18 & HTML5/CSS3</span></li>
-            <li><span>FastAPI & REST APIs</span></li>
-            <li><span>Node.js & Express.js</span></li>
-            <li><span>Streamlit & WebSockets</span></li>
-          </ul>
-        </div>
-
-        <div class="skill-box-clean">
-          <h3>🗄️ Databases & Tools</h3>
-          <ul class="skill-items">
-            <li><span>PostgreSQL & MongoDB</span></li>
-            <li><span>Redis & Socket.io</span></li>
-            <li><span>Docker & Git</span></li>
-            <li><span>Figma & Canva</span></li>
-          </ul>
-        </div>
-
-        <div class="skill-box-clean">
-          <h3>🤖 Enterprise Automation</h3>
-          <ul class="skill-items">
-            <li><span>Automation Anywhere (Advanced RPA)</span></li>
-            <li><span>RPA Bot Orchestration</span></li>
-            <li><span>Vercel CI/CD Deployment</span></li>
-          </ul>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Competitive Programming & Coding Profiles -->
-    <section id="coding-profiles" class="section">
-      <div class="section-head">
-        <span class="section-label">PROBLEM SOLVING</span>
-        <h2 class="section-heading">Competitive Programming & Coding Profiles</h2>
-      </div>
-
-      <div class="skills-grid-clean">
-        
-        <a href="https://leetcode.com/u/Sama_Reddy/" target="_blank" rel="noopener" class="skill-box-clean" style="text-decoration: none; color: inherit;">
-          <h3>⚡ LeetCode</h3>
-          <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0.5rem;">Handle: <strong style="color: var(--text-primary);">Sama_Reddy</strong></p>
-          <p style="font-size: 0.85rem; color: var(--text-tertiary);">Data Structures & Algorithms problem solving in Java.</p>
-          <div style="margin-top: 1rem; font-size: 0.82rem; font-weight: 700; color: var(--accent-blue);">View LeetCode Profile →</div>
-        </a>
-
-        <a href="https://codeforces.com/profile/Thanvik931" target="_blank" rel="noopener" class="skill-box-clean" style="text-decoration: none; color: inherit;">
-          <h3>🏆 Codeforces</h3>
-          <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0.5rem;">Handle: <strong style="color: var(--text-primary);">Thanvik931</strong></p>
-          <p style="font-size: 0.85rem; color: var(--text-tertiary);">Competitive programming contests & algorithm practice.</p>
-          <div style="margin-top: 1rem; font-size: 0.82rem; font-weight: 700; color: var(--accent-blue);">View Codeforces Profile →</div>
-        </a>
-
-        <a href="https://www.codechef.com/users/void_weasel_26" target="_blank" rel="noopener" class="skill-box-clean" style="text-decoration: none; color: inherit;">
-          <h3>🧑‍🍳 CodeChef</h3>
-          <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0.5rem;">Handle: <strong style="color: var(--text-primary);">void_weasel_26</strong></p>
-          <p style="font-size: 0.85rem; color: var(--text-tertiary);">Algorithmic challenges & coding contests.</p>
-          <div style="margin-top: 1rem; font-size: 0.82rem; font-weight: 700; color: var(--accent-blue);">View CodeChef Profile →</div>
-        </a>
-
-      </div>
-    </section>
-
-    <!-- Achievements & Certifications -->
-    <section id="achievements" class="section">
-      <div class="section-head">
-        <span class="section-label">HONORS & CERTIFICATIONS</span>
-        <h2 class="section-heading">Certifications & Achievements</h2>
-      </div>
-
-      <div class="achievements-grid-clean">
-        
-        <div class="achievement-box-clean">
-          <div class="achievement-icon">🏅</div>
-          <div class="achievement-body">
-            <h3>Automation Anywhere — Advanced Developer Certification</h3>
-            <div class="achievement-date">Credential: AAADVC2024A360 | May 2026</div>
-            <p>Certified Advanced Automation Professional covering RPA bot design, orchestration, and enterprise workflows.</p>
-          </div>
-        </div>
-
-        <div class="achievement-box-clean">
-          <div class="achievement-icon">🧠</div>
-          <div class="achievement-body">
-            <h3>NVIDIA Deep Learning Institute — Building LLM Applications</h3>
-            <div class="achievement-date">Completed Dec 2025 | NVIDIA DLI</div>
-            <p>Prompt engineering, chain-of-thought reasoning, and production LLM deployment patterns on NVIDIA stack.</p>
-          </div>
-        </div>
-
-        <div class="achievement-box-clean">
-          <div class="achievement-icon">🌟</div>
-          <div class="achievement-body">
-            <h3>GSSoC 2026 (GirlScript Summer of Code) — Contributor</h3>
-            <div class="achievement-date">Open Source Contributor | 2026</div>
-            <p>Selected contributor in one of India's largest open-source programs, committing code to real repositories.</p>
-          </div>
-        </div>
-
-        <div class="achievement-box-clean">
-          <div class="achievement-icon">🏆</div>
-          <div class="achievement-body">
-            <h3>2nd Place — KLH Internal Hackathon</h3>
-            <div class="achievement-date">KL University | 2025</div>
-            <p>Ranked 2nd out of 30+ teams; conceptualized, built, and pitched a working software prototype in 24 hours.</p>
-          </div>
-        </div>
-
-        <div class="achievement-box-clean">
-          <div class="achievement-icon">🎖️</div>
-          <div class="achievement-body">
-            <h3>National Cadet Corps (NCC) — 'A' & 'B' Certificates</h3>
-            <div class="achievement-date">Received 'B' Certificate in 2026 | Active Cadet</div>
-            <p>Completed structured training program; developed strong leadership, squad discipline, and team coordination skills. Received 'B' Certificate in 2026.</p>
-          </div>
-        </div>
-
-        <div class="achievement-box-clean">
-          <div class="achievement-icon">📜</div>
-          <div class="achievement-body">
-            <h3>Cambridge Linguaskill General — English Proficiency</h3>
-            <div class="achievement-date">CEFR Level B2 (Score: 161) | May 2025 | Cambridge Assessment</div>
-            <p>Certified CEFR Level B2 (Upper Intermediate) in English language proficiency by Cambridge Assessment English.</p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="section">
-      <div class="section-head">
-        <span class="section-label">ACADEMICS</span>
-        <h2 class="section-heading">Education</h2>
-      </div>
-
-      <div class="education-box-clean">
-        <div class="timeline-clean">
-          
-          <div class="timeline-node">
-            <div class="timeline-dot-clean"></div>
-            <div class="timeline-year">2024 – 2028 (3rd Year of 4)</div>
-            <div class="timeline-degree">B.Tech in Computer Science & Engineering</div>
-            <div class="timeline-school">KL University (KLH) — Hyderabad, India</div>
-            <div class="timeline-score">CGPA: <strong>9.0 / 10.0</strong></div>
-          </div>
-
-          <div class="timeline-node">
-            <div class="timeline-dot-clean"></div>
-            <div class="timeline-year">2022 – 2024</div>
-            <div class="timeline-degree">Intermediate Education (MPC)</div>
-            <div class="timeline-school">Narayana Junior College — Hyderabad</div>
-            <div class="timeline-score">Score: <strong>93%</strong></div>
-          </div>
-
-          <div class="timeline-node">
-            <div class="timeline-dot-clean"></div>
-            <div class="timeline-year">Completed 2022</div>
-            <div class="timeline-degree">Secondary Schooling</div>
-            <div class="timeline-school">The Hyderabad Public School</div>
-            <div class="timeline-score">Score: <strong>85%</strong></div>
-          </div>
-
-        </div>
-
-        <div class="coursework-clean">
-          <h4>Relevant Computer Science Coursework</h4>
-          <div class="course-pills">
-            <span>Operating Systems</span>
-            <span>Database Management Systems (DBMS)</span>
-            <span>Data Structures & Algorithms (DSA)</span>
-            <span>Computer Networks</span>
-            <span>Software Engineering</span>
-            <span>Discrete Mathematics</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-      <div class="section-head">
-        <span class="section-label">GET IN TOUCH</span>
-        <h2 class="section-heading">Contact Me</h2>
-      </div>
-
-      <div class="contact-grid-clean">
-        
-        <div class="contact-cards-list">
-          <div class="contact-card-item copy-email-btn">
-            <div class="contact-icon-box">📧</div>
-            <div class="contact-text-box">
-              <span>Email Address (Click to copy)</span>
-              <strong>thanvikreddy2@gmail.com</strong>
+            <div class="loader-footer">
+                <span class="loader-mono">WEB SYSTEMS &amp; AI GOVERNANCE</span>
+                <span class="loader-mono status-ready" id="loaderTag">[ STANDBY ]</span>
             </div>
-          </div>
-
-          <a href="tel:+918790505507" class="contact-card-item">
-            <div class="contact-icon-box">📱</div>
-            <div class="contact-text-box">
-              <span>Phone / Call</span>
-              <strong>+91 8790505507</strong>
-            </div>
-          </a>
-
-          <div class="contact-card-item">
-            <div class="contact-icon-box">📍</div>
-            <div class="contact-text-box">
-              <span>Location</span>
-              <strong>Hyderabad, India</strong>
-            </div>
-          </div>
         </div>
-
-        <div class="form-box-clean">
-          <h3>Send a Message via WhatsApp</h3>
-          <p>Send a direct inquiry straight to my phone.</p>
-
-          <form id="feedback-form" class="contact-form">
-            <div class="form-field">
-              <label for="senderName">Your Name / Organization</label>
-              <input type="text" id="senderName" placeholder="e.g. Recruiter / Hiring Manager" required>
-            </div>
-            <div class="form-field">
-              <label for="senderMessage">Message</label>
-              <textarea id="senderMessage" rows="4" placeholder="Hello Thanvik, I reviewed your portfolio and would like to connect regarding an internship opportunity..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">
-              <span>Send via WhatsApp</span>
-            </button>
-          </form>
-        </div>
-
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer>
-    <div class="footer-inner">
-      <div>
-        <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 0.2rem;">Sama Thanvik Reddy</h3>
-        <p style="font-size: 0.85rem; color: var(--text-secondary);">Computer Science Student & Full-Stack AI Developer</p>
-      </div>
-
-      <div style="display: flex; gap: 1.2rem;">
-        <a href="https://github.com/Thanvik931" target="_blank" rel="noopener" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">GitHub</a>
-        <a href="https://www.linkedin.com/in/sama-thanvik-reddy-127b76320/" target="_blank" rel="noopener" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">LinkedIn</a>
-        <a href="mailto:thanvikreddy2@gmail.com" style="color: var(--text-secondary); text-decoration: none; font-size: 0.9rem;">Email</a>
-      </div>
     </div>
-    <div class="footer-copy">
-      <p>&copy; 2026 Sama Thanvik Reddy. All rights reserved.</p>
+
+    <!-- ── CUSTOM CURSOR & PROGRESS BAR ── -->
+    <div id="cursor"></div>
+    <div id="scroll-progress"></div>
+
+    <!-- ── TOAST NOTIFICATION ── -->
+    <div id="toast" class="toast" role="status" aria-live="polite">
+        <i class="fas fa-check-circle" aria-hidden="true"></i>
+        <span id="toastMsg">Copied to clipboard</span>
     </div>
-  </footer>
 
-  <!-- Resume Modal -->
-  <div id="resume-modal" class="modal-backdrop">
-    <div class="modal-window">
-      <div class="modal-top">
-        <h3 style="font-size: 1.1rem; font-weight: 700;">📄 Sama Thanvik Reddy — Resume</h3>
-        <button id="close-modal-btn" class="modal-close">&times;</button>
-      </div>
-      <div class="modal-content">
-        <div class="resume-paper">
-          <h2 style="font-size: 1.6rem; margin-bottom: 0.2rem;">Sama Thanvik Reddy</h2>
-          <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1rem;">thanvikreddy2@gmail.com | +91 8790505507 | Hyderabad, India<br><strong>GitHub:</strong> github.com/Thanvik931 | <strong>LeetCode:</strong> leetcode.com/u/Sama_Reddy | <strong>Codeforces:</strong> codeforces.com/profile/Thanvik931 | <strong>CodeChef:</strong> codechef.com/users/void_weasel_26</p>
-          <hr style="border: 0; height: 1px; background: var(--border-color); margin-bottom: 1.2rem;">
-          
-          <h4 style="color: var(--accent-blue); margin-bottom: 0.4rem; font-size: 0.95rem;">EDUCATION</h4>
-          <p style="font-size: 0.9rem; margin-bottom: 1rem;"><strong>KL University (KLH)</strong> — B.Tech Computer Science & Engineering (2024 – 2028)<br>CGPA: <strong>9.0 / 10.0</strong> | 3rd Year of 4</p>
-          
-          <h4 style="color: var(--accent-blue); margin-bottom: 0.4rem; font-size: 0.95rem;">TECHNICAL SKILLS</h4>
-          <p style="font-size: 0.88rem; margin-bottom: 0.3rem;">• <strong>Languages:</strong> Java (Data Structures & Algorithms), Python, JavaScript, TypeScript, SQL, C</p>
-          <p style="font-size: 0.88rem; margin-bottom: 0.3rem;">• <strong>Frontend:</strong> React 18, HTML5/CSS3, Figma, Canva, Responsive Design</p>
-          <p style="font-size: 0.88rem; margin-bottom: 0.3rem;">• <strong>Backend & Databases:</strong> FastAPI, Node.js, Express.js, Streamlit, PostgreSQL, MongoDB, Redis, Docker</p>
-          <p style="font-size: 0.88rem; margin-bottom: 0.3rem;">• <strong>AI / ML:</strong> SHAP, LIME, Fairlearn, AIF360, LLM Prompt Engineering, Explainable AI</p>
-          <p style="font-size: 0.88rem; margin-bottom: 1rem;">• <strong>Automation:</strong> Automation Anywhere (Advanced Developer Certified)</p>
+    <!-- ── BACK TO TOP BUTTON ── -->
+    <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
 
-          <h4 style="color: var(--accent-blue); margin-bottom: 0.4rem; font-size: 0.95rem;">PROJECTS & EXPERIENCE</h4>
-          <p style="font-size: 0.88rem; margin-bottom: 0.3rem;">• <strong>NeuroCloak — AI Governance Dashboard:</strong> React 18, WebSockets, Docker, Cognitive AI metrics (Authoring Conference Paper).</p>
-          <p style="font-size: 0.88rem; margin-bottom: 1rem;">• <strong>StepUp for AI — Frontend Developer:</strong> Building UI components & responsive interfaces (Ending Aug 15, 2026).</p>
+    <!-- ── HEADER / NAVIGATION ── -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-container">
+            <!-- Brand -->
+            <a href="#hero" class="brand-link">
+                <span class="brand-mono">ST /</span>
+                <span class="brand-name">Sama Thanvik Reddy</span>
+            </a>
 
-          <h4 style="color: var(--accent-blue); margin-bottom: 0.4rem; font-size: 0.95rem;">CERTIFICATIONS & ACHIEVEMENTS</h4>
-          <p style="font-size: 0.88rem;">• Automation Anywhere Advanced Developer Certification (AAADVC2024A360)<br>• NVIDIA DLI Building LLM Applications<br>• Cambridge Linguaskill General — CEFR Level B2 (Score: 161)<br>• GSSoC 2026 Contributor | 2nd Place KLH Hackathon (2025) | NCC 'A' & 'B' Certificates (B Cert 2026)</p>
+            <!-- Desktop Nav Links -->
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#projects" class="nav-link">Work</a>
+                <a href="#opensource" class="nav-link">Open Source <span class="oss-count-badge">3</span></a>
+                <a href="#experience" class="nav-link">Timeline</a>
+                <a href="#skills" class="nav-link">Arsenal</a>
+                <a href="#credentials" class="nav-link">Credentials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <!-- Actions: Theme Toggle & Resume -->
+            <div class="header-actions">
+                <button type="button" id="themeToggle" class="btn-theme-toggle" aria-label="Toggle theme" title="Switch Theme">
+                    <i class="fas fa-sun theme-icon-sun" aria-hidden="true"></i>
+                    <i class="fas fa-moon theme-icon-moon" aria-hidden="true"></i>
+                </button>
+
+                <a href="Sama_Thanvik_Reddy_Resume.pdf"
+                    target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                    <span>Resume</span>
+                    <i class="fas fa-file-pdf" aria-hidden="true"></i>
+                </a>
+
+                <button type="button" id="mobileMenuToggle" class="btn-mobile-menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
-      </div>
-      <div class="modal-bottom">
-        <button id="modal-download-btn" class="btn btn-primary btn-sm">
-          <span>Print / Download Resume</span>
-        </button>
-      </div>
-    </div>
-  </div>
 
-  <script type="module" src="/main.js"></script>
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu" class="mobile-menu">
+            <a href="#projects" class="mobile-nav-link">Work</a>
+            <a href="#opensource" class="mobile-nav-link">Open Source (3 PRs)</a>
+            <a href="#experience" class="mobile-nav-link">Timeline</a>
+            <a href="#skills" class="mobile-nav-link">Arsenal</a>
+            <a href="#credentials" class="mobile-nav-link">Credentials</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+            <a href="Sama_Thanvik_Reddy_Resume.pdf" target="_blank" rel="noopener" class="mobile-nav-link" style="color: var(--accent); font-weight: 600;">Resume (PDF) <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.8em;" aria-hidden="true"></i></a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ── HERO SECTION ── -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <!-- Left: Headline & Bio -->
+                <div class="hero-content">
+                    <div class="hero-status-pill">
+                        <span class="status-pulse-dot"></span>
+                        <span class="status-text">IEEE NEPCON 2026 Author &bull; OSS &amp; Web Systems</span>
+                        <span class="status-sep">/</span>
+                        <span class="status-sub">KL University</span>
+                    </div>
+
+                    <!-- Senior Editorial Line Reveal Headline -->
+                    <h1 class="hero-headline">
+                        <span class="line-wrap"><span class="line-inner">Building resilient</span></span>
+                        <span class="line-wrap"><span class="line-inner">web platforms, backends</span></span>
+                        <span class="line-wrap"><span class="line-inner em">&amp; AI-governance systems.</span></span>
+                    </h1>
+
+                    <p class="hero-bio">
+                        I’m <strong>Sama Thanvik Reddy</strong>, a Computer Science undergraduate at <strong>KL
+                            University</strong> (CGPA 9.1) building full-stack web platforms and AI-governance
+                        architectures. With frontend engineering experience at <strong>StepUp for AI</strong>, a
+                        research paper accepted at <strong>IEEE NEPCON 2026</strong>, a <strong>MongoDB Hackathon
+                            Runner-Up</strong> finish, and open-source contributions to <strong>freeCodeCamp</strong>,
+                        <strong>Assistly</strong>, and <strong>Oppia Android</strong>, I engineer clean, reliable
+                        software from database to UI.
+                    </p>
+
+                    <!-- Primary Actions -->
+                    <div class="hero-action-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Selected Work</span>
+                            <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                        </a>
+                        <a href="#opensource" class="btn btn-secondary">
+                            <i class="fas fa-code-merge" aria-hidden="true"></i>
+                            <span>Open Source (3 PRs)</span>
+                        </a>
+                        <a href="Sama_Thanvik_Reddy_Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+                            <i class="far fa-file-pdf" aria-hidden="true"></i>
+                            <span>View Resume</span>
+                        </a>
+                        <button type="button" class="btn btn-outline copy-email-btn" data-copy="thanvikreddy2@gmail.com">
+                            <i class="far fa-copy" aria-hidden="true"></i>
+                            <span>Copy Email</span>
+                        </button>
+                    </div>
+
+                    <!-- Social Icons Strip -->
+                    <div class="hero-social-row">
+                        <a href="https://github.com/Thanvik931" target="_blank" rel="noopener"
+                            class="social-link" title="GitHub">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sama-thanvik-reddy-127b76320/" target="_blank" rel="noopener"
+                            class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="mailto:thanvikreddy2@gmail.com" class="social-link" title="Email">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <span>Email</span>
+                        </a>
+                        <a href="https://www.codechef.com/users/void_weasel_26" target="_blank" rel="noopener" class="social-link"
+                            title="CodeChef">
+                            <i class="fas fa-terminal" aria-hidden="true"></i>
+                            <span>CodeChef</span>
+                        </a>
+                        <a href="https://leetcode.com/u/Sama_Reddy/" target="_blank" rel="noopener" class="social-link"
+                            title="LeetCode">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+                            <span>LeetCode</span>
+                        </a>
+                        <a href="https://codeforces.com/profile/Thanvik931" target="_blank" rel="noopener" class="social-link"
+                            title="Codeforces">
+                            <i class="fas fa-chart-simple" aria-hidden="true"></i>
+                            <span>Codeforces</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Profile Block (Restrained, Editorial) -->
+                <div class="hero-sidebar">
+                    <div class="profile-block">
+                        <div class="profile-img-wrap">
+                            <img src="profile.jpg" alt="Sama Thanvik Reddy" class="profile-photo" width="340" height="340" fetchpriority="high">
+                        </div>
+                        <div class="profile-info">
+                            <div class="pi-row">
+                                <span class="pi-label">Primary Focus</span>
+                                <span class="pi-val">Web &bull; Backend &bull; AI Governance</span>
+                            </div>
+                            <div class="pi-row">
+                                <span class="pi-label">Experience</span>
+                                <span class="pi-val">Frontend Intern &bull; StepUp for AI</span>
+                            </div>
+                            <div class="pi-row">
+                                <span class="pi-label">Academics</span>
+                                <span class="pi-val">B.Tech CSE · KL University</span>
+                            </div>
+                            <div class="pi-row">
+                                <span class="pi-label">Open For</span>
+                                <span class="pi-val available">SWE &amp; Full-Stack Roles</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Metrics Dock -->
+            <div class="container hero-metrics-container">
+                <div class="metrics-dock">
+                    <div class="metric-card">
+                        <div class="metric-val"><span class="counter" data-target="9.1" data-decimals="1">9.1</span>
+                            <span class="metric-unit">/ 10</span></div>
+                        <div class="metric-desc">CGPA · KL University CSE</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-val"><span class="counter" data-target="1">1</span> <span
+                                class="metric-tag">IEEE</span></div>
+                        <div class="metric-desc">Accepted Paper · IEEE NEPCON 2026</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-val">#<span class="counter" data-target="2">2</span> <span
+                                class="metric-tag">2x Podium</span></div>
+                        <div class="metric-desc">MongoDB &amp; KLH Hackathons</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-val"><span class="counter" data-target="300">300</span><span
+                                class="metric-unit">+</span></div>
+                        <div class="metric-desc">CodeChef Problems · 46 Contests</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── BRAND / AFFILIATIONS STRIP (Smooth Monospace Marquee) ── -->
+        <section class="affiliations-strip" aria-label="Highlights and affiliations">
+            <div class="affiliations-track">
+                <div class="affil-item"><i class="fas fa-file-lines" aria-hidden="true"></i> IEEE NEPCON 2026 (Accepted Paper)</div>
+                <div class="affil-sep">/</div>
+                <div class="affil-item"><i class="fas fa-briefcase" aria-hidden="true"></i> StepUp for AI (Frontend Intern)</div>
+                <div class="affil-sep">/</div>
+                <div class="affil-item"><i class="fab fa-free-code-camp" aria-hidden="true"></i> freeCodeCamp (Merged PR)</div>
+                <div class="affil-sep">/</div>
+                <div class="affil-item"><i class="fab fa-android" aria-hidden="true"></i> Oppia Android (Kotlin Contributor)</div>
+                <div class="affil-sep">/</div>
+                <div class="affil-item"><i class="fas fa-database" aria-hidden="true"></i> MongoDB Associate Developer</div>
+                <div class="affil-sep">/</div>
+                <div class="affil-item"><i class="fas fa-trophy" aria-hidden="true"></i> MongoDB Hackathon (Runner-Up)</div>
+                <div class="affil-sep">/</div>
+                <div class="affil-item"><i class="fas fa-award" aria-hidden="true"></i> KLH Hackathon (2nd Place)</div>
+                <div class="affil-sep">/</div>
+                <div class="affil-item"><i class="fas fa-terminal" aria-hidden="true"></i> CodeChef (300 Problems · 46 Contests)</div>
+                <div class="affil-sep">/</div>
+                <div class="affil-item"><i class="fas fa-microchip" aria-hidden="true"></i> NVIDIA LLM Prompt Engineering</div>
+                <div class="affil-sep">/</div>
+                <div class="affil-item"><i class="fas fa-graduation-cap" aria-hidden="true"></i> KL University (B.Tech CSE · 9.1 CGPA)</div>
+                <div class="affil-sep">/</div>
+            </div>
+        </section>
+
+        <!-- ── FEATURED PROJECTS (Editorial 3D Tilt List) ── -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-eyebrow">
+                        <span class="section-line"></span>
+                        <span class="section-tag">SELECTED SYSTEMS &amp; ARCHITECTURE</span>
+                    </div>
+                    <h2 class="section-title">Engineering Projects</h2>
+                    <p class="section-desc">AI-governance frameworks, satellite ground-station booking platforms, and
+                        browser-native 3D WebXR simulators.</p>
+                </div>
+
+                <!-- Editorial Project List -->
+                <div class="project-list" data-reveal>
+
+                    <!-- PROJECT 01: NEUROCLOAK -->
+                    <article class="project-item">
+                        <div class="pi-left">
+                            <span class="pi-num">01 / 04</span>
+                        </div>
+
+                        <div class="pi-main">
+                            <div class="pi-title-row">
+                                <h3 class="pi-name">NeuroCloak</h3>
+                                <span class="pi-badge flagship">Flagship</span>
+                                <span class="pi-badge award"><i class="fas fa-file-lines" aria-hidden="true"></i> IEEE NEPCON 2026</span>
+                            </div>
+                            <p class="pi-tagline">Cognitive Digital Twin Framework for AI Governance</p>
+                            <p class="pi-desc">
+                                Built the backend, data model, and experimental evaluation pipeline as part of a 5-member
+                                research engineering team. Paper accepted at IEEE NEPCON 2026 (Kathmandu, Dec 2026),
+                                with results recomputed on the UCI German Credit dataset and verified with a fairness
+                                check across age groups.
+                            </p>
+
+                            <div class="pi-specs">
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">IEEE NEPCON 2026</span>
+                                    <span class="pi-spec-detail">Accepted paper (Kathmandu, Dec 2026)</span>
+                                </div>
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">UCI German Credit</span>
+                                    <span class="pi-spec-detail">Recomputed experiments &amp; fairness audit</span>
+                                </div>
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">Backend &amp; Data Model</span>
+                                    <span class="pi-spec-detail">Architected MongoDB &amp; Mongoose schemas</span>
+                                </div>
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">Age-Group Fairness</span>
+                                    <span class="pi-spec-detail">Cross-demographic bias evaluation</span>
+                                </div>
+                            </div>
+
+                            <div class="pi-stack">
+                                MongoDB · Mongoose · Python · AI Governance · Fairness Evaluation · Backend Architecture
+                            </div>
+                        </div>
+
+                        <div class="pi-right">
+                            <a href="https://github.com/Thanvik931/NeuroCloak.git" target="_blank" rel="noopener"
+                                class="btn btn-sm btn-outline">
+                                <i class="fab fa-github" aria-hidden="true"></i> <span>Repository</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 02: SATELLITE GROUND STATION BOOKING PLATFORM -->
+                    <article class="project-item">
+                        <div class="pi-left">
+                            <span class="pi-num">02 / 04</span>
+                        </div>
+
+                        <div class="pi-main">
+                            <div class="pi-title-row">
+                                <h3 class="pi-name">Satellite Ground Station Booking Platform</h3>
+                                <span class="pi-badge">In Progress</span>
+                                <span class="pi-badge">Full-Stack</span>
+                            </div>
+                            <p class="pi-tagline">Unified Ground Station Provider Comparison &amp; Contact Pass Scheduling</p>
+                            <p class="pi-desc">
+                                Web platform enabling satellite operators to compare ground station providers—including
+                                Dhruva Space, Azista, and ISRO per-pass offerings—and book contact passes in one
+                                place. Powered by a Django and PostgreSQL backend managing stations, satellites, passes,
+                                and bookings with a React front end.
+                            </p>
+
+                            <div class="pi-specs">
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">Multi-Provider</span>
+                                    <span class="pi-spec-detail">Dhruva Space, Azista &amp; ISRO per-pass</span>
+                                </div>
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">Relational Core</span>
+                                    <span class="pi-spec-detail">Stations, satellites, passes &amp; bookings</span>
+                                </div>
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">Django + PostgreSQL</span>
+                                    <span class="pi-spec-detail">Structured API &amp; scheduling backend</span>
+                                </div>
+                                <div class="pi-spec">
+                                    <span class="pi-spec-title">React Interface</span>
+                                    <span class="pi-spec-detail">Side-by-side comparison &amp; booking</span>
+                                </div>
+                            </div>
+
+                            <div class="pi-stack">
+                                React · Django · PostgreSQL · REST APIs · Pass Scheduling
+                            </div>
+                        </div>
+
+                        <div class="pi-right">
+                            <a href="https://github.com/Thanvik931" target="_blank" rel="noopener"
+                                class="btn btn-sm btn-outline">
+                                <i class="fab fa-github" aria-hidden="true"></i> <span>GitHub Profile</span>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- 2-COLUMN SUBGRID: COMPACT PROJECTS -->
+                <div class="projects-subgrid" style="margin-top: 24px;" data-stagger>
+                    <!-- Project 3: VR Robotic Arm Simulator -->
+                    <div class="project-card-compact">
+                        <div class="compact-header">
+                            <span class="card-badge-num">PROJECT 03 · IN PROGRESS</span>
+                            <div class="compact-links">
+                                <a href="https://github.com/Thanvik931" target="_blank" rel="noopener"
+                                    class="icon-link" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="compact-title">VR Robotic Arm Simulator</h4>
+                        <p class="compact-subtitle">Zero-Install 3D &amp; WebXR Browser Simulator</p>
+                        <p class="compact-text">
+                            Browser-based simulator for practising robotic arm manipulation in 3D, built with three.js
+                            and WebXR so it runs directly in Chrome with nothing to install. Working features include
+                            joint controls, picking up objects, and VR headset support.
+                        </p>
+                        <div class="tech-tag-row">
+                            <span class="tech-tag">three.js</span>
+                            <span class="tech-tag">WebXR</span>
+                            <span class="tech-tag">3D Kinematics</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: StepUp for AI Investor Dashboard -->
+                    <div class="project-card-compact">
+                        <div class="compact-header">
+                            <span class="card-badge-num">PROJECT 04 · INTERNSHIP</span>
+                            <div class="compact-links">
+                                <a href="https://github.com/Thanvik931" target="_blank" rel="noopener"
+                                    class="icon-link" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                        <h4 class="compact-title">StepUp for AI — Investor Dashboard</h4>
+                        <p class="compact-subtitle">Multi-Panel Investor Workflow &amp; Shortlisting UI</p>
+                        <p class="compact-text">
+                            Built an Investor Dashboard front end in HTML, CSS and JavaScript featuring three
+                            switchable panels (Pitch Decks, Investor Profile, and Contact Details), live filtering,
+                            and persistent browser shortlisting via localStorage.
+                        </p>
+                        <div class="tech-tag-row">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">localStorage</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── OPEN SOURCE CONTRIBUTIONS (Refined Ledger) ── -->
+        <section id="opensource" class="section section-alt">
+            <div class="container">
+                <div class="section-header-split">
+                    <div>
+                        <div class="section-eyebrow">
+                            <span class="section-line"></span>
+                            <span class="section-tag">OPEN SOURCE CONTRIBUTIONS</span>
+                        </div>
+                        <h2 class="section-title">Open Source Contributions</h2>
+                        <p class="section-desc">Pull requests across international open-source organizations including
+                            freeCodeCamp, Assistly, and Oppia Android.</p>
+                    </div>
+                    <div class="oss-stat-counter">
+                        <span class="oss-stat-num">3</span>
+                        <span class="oss-stat-label">Pull Requests<br>2 Merged · 1 Review</span>
+                    </div>
+                </div>
+
+                <!-- Clean Pull Request Ledger -->
+                <div class="pr-ledger">
+                    <!-- PR 1: freeCodeCamp #71338 -->
+                    <div class="pr-ledger-row pr-newest">
+                        <div class="col-pr-id">
+                            <span class="pr-hash">#71338</span>
+                            <span class="badge-new">MERGED</span>
+                        </div>
+                        <div class="col-pr-repo">
+                            <span class="repo-tag fcc"><i class="fab fa-free-code-camp" aria-hidden="true"></i> freeCodeCamp</span>
+                        </div>
+                        <div class="col-pr-details">
+                            <div class="pr-title">Fixed the title and comma splices in the Python curriculum’s OOP quiz</div>
+                            <div class="pr-meta-pills">
+                                <span>Markdown</span>
+                                <span>Git</span>
+                                <span>Python Curriculum</span>
+                            </div>
+                        </div>
+                        <div class="col-pr-status">
+                            <span class="badge-merged"><i class="fas fa-check" aria-hidden="true"></i> Merged</span>
+                        </div>
+                        <div class="col-pr-action">
+                            <a href="https://github.com/freeCodeCamp/freeCodeCamp/pull/71338" target="_blank" rel="noopener"
+                                class="btn-icon" title="View on GitHub" aria-label="View freeCodeCamp PR #71338 on GitHub">
+                                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- PR 2: Assistly #7 -->
+                    <div class="pr-ledger-row">
+                        <div class="col-pr-id">
+                            <span class="pr-hash">#7</span>
+                        </div>
+                        <div class="col-pr-repo">
+                            <span class="repo-tag"><i class="fas fa-code-branch" aria-hidden="true"></i> Assistly</span>
+                        </div>
+                        <div class="col-pr-details">
+                            <div class="pr-title">Built a Notification Preferences panel component</div>
+                            <div class="pr-meta-pills">
+                                <span>React</span>
+                                <span>JavaScript</span>
+                                <span>CSS</span>
+                            </div>
+                        </div>
+                        <div class="col-pr-status">
+                            <span class="badge-merged"><i class="fas fa-check" aria-hidden="true"></i> Merged</span>
+                        </div>
+                        <div class="col-pr-action">
+                            <a href="https://github.com/Thanvik931" target="_blank" rel="noopener"
+                                class="btn-icon" title="View on GitHub" aria-label="View Assistly PR #7 on GitHub">
+                                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- PR 3: Oppia Android #6524 -->
+                    <div class="pr-ledger-row">
+                        <div class="col-pr-id">
+                            <span class="pr-hash">#6524</span>
+                        </div>
+                        <div class="col-pr-repo">
+                            <span class="repo-tag"><i class="fab fa-android" aria-hidden="true"></i> oppia/oppia-android</span>
+                        </div>
+                        <div class="col-pr-details">
+                            <div class="pr-title">Added an “Add and Delete Profiles” section to Developer Options, with tests</div>
+                            <div class="pr-meta-pills">
+                                <span>Kotlin</span>
+                                <span>Developer Options</span>
+                                <span>Unit Tests</span>
+                            </div>
+                        </div>
+                        <div class="col-pr-status">
+                            <span class="badge-review"><i class="fas fa-clock" aria-hidden="true"></i> In Review</span>
+                        </div>
+                        <div class="col-pr-action">
+                            <a href="https://github.com/oppia/oppia-android/pull/6524" target="_blank" rel="noopener"
+                                class="btn-icon" title="View on GitHub" aria-label="View Oppia Android PR #6524 on GitHub">
+                                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── WORK EXPERIENCE & EDUCATION ── -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-eyebrow">
+                        <span class="section-line"></span>
+                        <span class="section-tag">CAREER PATH &amp; ACADEMICS</span>
+                    </div>
+                    <h2 class="section-title">Experience &amp; Education</h2>
+                    <p class="section-desc">Frontend product engineering alongside computer science fundamentals and
+                        research.</p>
+                </div>
+
+                <div class="experience-grid">
+                    <!-- Left: Professional Work -->
+                    <div class="exp-column">
+                        <h3 class="column-heading"><i class="fas fa-briefcase" aria-hidden="true"></i> Experience</h3>
+
+                        <div class="timeline-stack">
+                            <!-- Role 1: StepUp for AI -->
+                            <div class="timeline-card">
+                                <div class="timeline-top">
+                                    <div>
+                                        <span class="role-badge"
+                                            style="background: rgba(139,159,232,0.1); color: var(--a); border-color: rgba(139,159,232,0.2);">Internship</span>
+                                        <h4 class="role-title">Frontend Intern</h4>
+                                        <div class="company-name">StepUp for AI – Investor Dashboard</div>
+                                    </div>
+                                    <span class="time-period">Jun 2026 – Aug 2026</span>
+                                </div>
+                                <ul class="bullet-list">
+                                    <li>Built an Investor Dashboard front end in <strong>HTML, CSS and JavaScript</strong>
+                                        with three switchable panels: Pitch Decks, Investor Profile and Contact Details.</li>
+                                    <li>Added live filtering and a shortlist feature that saves choices in the browser
+                                        using <strong>localStorage</strong>.</li>
+                                </ul>
+                                <div class="tech-tag-row">
+                                    <span class="tech-tag">HTML</span>
+                                    <span class="tech-tag">CSS</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">localStorage</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Academic Foundations -->
+                    <div class="exp-column">
+                        <h3 class="column-heading"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</h3>
+
+                        <div class="timeline-stack">
+                            <!-- KL University -->
+                            <div class="timeline-card academic-card">
+                                <div class="timeline-top">
+                                    <div>
+                                        <span class="role-badge">Degree Program</span>
+                                        <h4 class="role-title">B.Tech in Computer Science &amp; Engineering</h4>
+                                        <div class="company-name">KL University, Hyderabad, India</div>
+                                    </div>
+                                    <span class="time-period">2024 – Present</span>
+                                </div>
+
+                                <div class="cgpa-highlight-box">
+                                    <div class="cgpa-figure">9.1 <span class="cgpa-denom">/ 10</span></div>
+                                    <div class="cgpa-info">
+                                        <strong>CGPA</strong>
+                                    </div>
+                                </div>
+
+                                <div class="coursework-block">
+                                    <span class="cw-heading">Core Coursework:</span>
+                                    <div class="cw-tags">
+                                        <span>Operating Systems</span>
+                                        <span>DBMS</span>
+                                        <span>Deep Learning</span>
+                                        <span>Agile and DevOps</span>
+                                        <span>Microservices</span>
+                                        <span>Visual Programming (ASP.NET)</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Narayana Junior College -->
+                            <div class="timeline-card">
+                                <div class="timeline-top">
+                                    <div>
+                                        <h4 class="role-title">Class XII, Board of Intermediate Education</h4>
+                                        <div class="company-name">Narayana Junior College</div>
+                                    </div>
+                                    <span class="time-period">2022 – 2024</span>
+                                </div>
+                                <ul class="bullet-list">
+                                    <li>Completed Intermediate Education with <strong>92.6%</strong> aggregate.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── TECHNICAL ARSENAL (Clean Editorial Skills Table) ── -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-eyebrow">
+                        <span class="section-line"></span>
+                        <span class="section-tag">COMPETENCIES &amp; STACK</span>
+                    </div>
+                    <h2 class="section-title">Technical Arsenal</h2>
+                    <p class="section-desc">Languages, backend frameworks, databases, and AI tooling I use to build
+                        production systems.</p>
+                </div>
+
+                <div class="skills-table">
+                    <!-- Languages -->
+                    <div class="skills-row">
+                        <span class="skill-cat">Languages</span>
+                        <div class="skill-tags">
+                            <span class="skill-pill primary">Python</span>
+                            <span class="skill-pill primary">Java</span>
+                            <span class="skill-pill primary">Kotlin</span>
+                            <span class="skill-pill primary">JavaScript</span>
+                            <span class="skill-pill">SQL</span>
+                            <span class="skill-pill">React</span>
+                            <span class="skill-pill">HTML</span>
+                            <span class="skill-pill">CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend & APIs -->
+                    <div class="skills-row">
+                        <span class="skill-cat">Backend &amp; APIs</span>
+                        <div class="skill-tags">
+                            <span class="skill-pill primary">Django</span>
+                            <span class="skill-pill primary">Django REST Framework</span>
+                            <span class="skill-pill primary">FastAPI</span>
+                            <span class="skill-pill">Flask</span>
+                            <span class="skill-pill">REST APIs</span>
+                            <span class="skill-pill">Microservices</span>
+                            <span class="skill-pill">JWT</span>
+                            <span class="skill-pill">RBAC</span>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skills-row">
+                        <span class="skill-cat">Databases</span>
+                        <div class="skill-tags">
+                            <span class="skill-pill primary">PostgreSQL</span>
+                            <span class="skill-pill primary">MongoDB</span>
+                            <span class="skill-pill">Redis</span>
+                            <span class="skill-pill">Caching</span>
+                            <span class="skill-pill">Vector Search</span>
+                        </div>
+                    </div>
+
+                    <!-- AI & ML -->
+                    <div class="skills-row">
+                        <span class="skill-cat">AI &amp; ML</span>
+                        <div class="skill-tags">
+                            <span class="skill-pill primary">Machine Learning</span>
+                            <span class="skill-pill primary">RAG</span>
+                            <span class="skill-pill primary">LLMs</span>
+                            <span class="skill-pill">Scikit-learn</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools & DevOps -->
+                    <div class="skills-row">
+                        <span class="skill-cat">Tools &amp; DevOps</span>
+                        <div class="skill-tags">
+                            <span class="skill-pill primary">Git</span>
+                            <span class="skill-pill primary">Docker</span>
+                            <span class="skill-pill">GitHub Actions</span>
+                            <span class="skill-pill">CI/CD</span>
+                            <span class="skill-pill">Linux</span>
+                            <span class="skill-pill">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CERTIFICATIONS & RECOGNITION ── -->
+        <section id="credentials" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-eyebrow">
+                        <span class="section-line"></span>
+                        <span class="section-tag">VERIFIED CREDENTIALS</span>
+                    </div>
+                    <h2 class="section-title">Achievements &amp; Certifications</h2>
+                    <p class="section-desc">Research acceptance, hackathon podiums, industry certifications, competitive
+                        programming, and NCC leadership.</p>
+                </div>
+
+                <div class="credentials-grid" data-stagger>
+                    <!-- 1. IEEE NEPCON 2026 -->
+                    <div class="cred-card">
+                        <div class="cred-icon award-indigo"><i class="fas fa-file-lines" aria-hidden="true"></i></div>
+                        <span class="cred-type">Research Publication</span>
+                        <h3 class="cred-title">IEEE NEPCON 2026</h3>
+                        <p class="cred-org">Paper accepted at IEEE NEPCON 2026 (Kathmandu, Dec 2026) for NeuroCloak AI
+                            Governance framework.</p>
+                        <a href="https://github.com/Thanvik931/NeuroCloak.git" target="_blank" rel="noopener" class="cred-link">
+                            <span>View Project</span> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <!-- 2. MongoDB Hackathon Runner-Up -->
+                    <div class="cred-card">
+                        <div class="cred-icon award-gold"><i class="fas fa-trophy" aria-hidden="true"></i></div>
+                        <span class="cred-type">Hackathon Award</span>
+                        <h3 class="cred-title">Runner-Up, MongoDB Hackathon</h3>
+                        <p class="cred-org">Awarded Runner-Up finish at the MongoDB Hackathon for rapid full-stack
+                            product engineering.</p>
+                    </div>
+
+                    <!-- 3. KLH Hackathon 2nd Place -->
+                    <div class="cred-card">
+                        <div class="cred-icon award-amber"><i class="fas fa-medal" aria-hidden="true"></i></div>
+                        <span class="cred-type">Hackathon Award</span>
+                        <h3 class="cred-title">2nd Place, KLH Hackathon</h3>
+                        <p class="cred-org">Secured 2nd Place at KLH Hackathon among competing collegiate engineering
+                            teams.</p>
+                    </div>
+
+                    <!-- 4. MongoDB Associate Developer -->
+                    <div class="cred-card">
+                        <div class="cred-icon award-green"><i class="fas fa-database" aria-hidden="true"></i></div>
+                        <span class="cred-type">Database Certification</span>
+                        <h3 class="cred-title">MongoDB Associate Developer</h3>
+                        <p class="cred-org">Official MongoDB Associate Developer certification in document modeling and
+                            query optimization.</p>
+                    </div>
+
+                    <!-- 5. NVIDIA LLM & Cambridge Linguaskill B2 -->
+                    <div class="cred-card">
+                        <div class="cred-icon award-teal"><i class="fas fa-microchip" aria-hidden="true"></i></div>
+                        <span class="cred-type">AI &amp; Language Credentials</span>
+                        <h3 class="cred-title">NVIDIA LLM &amp; Cambridge B2</h3>
+                        <p class="cred-org">NVIDIA LLM Prompt Engineering certificate &amp; Cambridge Linguaskill B2. In
+                            progress: AWS Cloud Practitioner, Salesforce Admin, Automation Anywhere.</p>
+                    </div>
+
+                    <!-- 6. CodeChef & NCC Cadet (JUO) -->
+                    <div class="cred-card">
+                        <div class="cred-icon award-blue"><i class="fas fa-terminal" aria-hidden="true"></i></div>
+                        <span class="cred-type">Competitive &amp; Leadership</span>
+                        <h3 class="cred-title">CodeChef &amp; NCC Cadet (JUO)</h3>
+                        <p class="cred-org">CodeChef (void_weasel_26): 300 problems solved, 46 contests. NCC Cadet
+                            (JUO), 1(T) BN NCC Army Wing: A &amp; B certificates, C certificate in progress (2027).</p>
+                        <a href="https://www.codechef.com/users/void_weasel_26" target="_blank" rel="noopener" class="cred-link">
+                            <span>CodeChef Profile</span> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CONTACT SECTION ── -->
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <div class="section-eyebrow">
+                            <span class="section-line"></span>
+                            <span class="section-tag">INITIATE CONTACT</span>
+                        </div>
+                        <h2 class="contact-heading">Let's build something exceptional together.</h2>
+                        <p class="contact-lead">
+                            Open to software engineering internships, full-stack &amp; backend roles, and research or
+                            open-source collaborations.
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="method-card">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <div>
+                                    <span class="method-lbl">Direct Email</span>
+                                    <a href="mailto:thanvikreddy2@gmail.com"
+                                        class="method-val">thanvikreddy2@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="method-card">
+                                <i class="fas fa-phone" aria-hidden="true"></i>
+                                <div>
+                                    <span class="method-lbl">Phone (Hyderabad, India)</span>
+                                    <a href="tel:+918790505507" class="method-val">+91-8790505507</a>
+                                </div>
+                            </div>
+
+                            <div class="method-card">
+                                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                <div>
+                                    <span class="method-lbl">LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/sama-thanvik-reddy-127b76320/" target="_blank"
+                                        rel="noopener" class="method-val">sama-thanvik-reddy</a>
+                                </div>
+                            </div>
+
+                            <div class="method-card">
+                                <i class="fab fa-github" aria-hidden="true"></i>
+                                <div>
+                                    <span class="method-lbl">GitHub</span>
+                                    <a href="https://github.com/Thanvik931" target="_blank" rel="noopener"
+                                        class="method-val">Thanvik931</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contactForm" action="https://formsubmit.co/ajax/thanvikreddy2@gmail.com"
+                            method="POST">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_subject" value="New Portfolio Message">
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" placeholder="Alex Morgan" autocomplete="name" required>
+                                </div>
+                                <div class="form-field">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" name="email" placeholder="alex@example.com"
+                                        autocomplete="email" inputmode="email" required>
+                                </div>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject"
+                                    placeholder="Software Engineer Role / Collaboration" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4"
+                                    placeholder="Hi Thanvik, we'd like to discuss..."
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ── FOOTER ── -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <span class="footer-name">Sama Thanvik Reddy</span>
+                <span class="footer-sep">·</span>
+                <span class="footer-copy">&copy; 2026 Hyderabad, India.</span>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/Thanvik931" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/sama-thanvik-reddy-127b76320/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:thanvikreddy2@gmail.com">Email</a>
+                <a href="https://www.codechef.com/users/void_weasel_26" target="_blank" rel="noopener">CodeChef</a>
+                <a href="https://leetcode.com/u/Sama_Reddy/" target="_blank" rel="noopener">LeetCode</a>
+                <a href="https://codeforces.com/profile/Thanvik931" target="_blank" rel="noopener">Codeforces</a>
+                <a href="Sama_Thanvik_Reddy_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=1"></script>
 </body>
 
 </html>
